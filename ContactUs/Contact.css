@@ -1,0 +1,113 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: "Condensed";
+    src: url(shrift/Roboto_Condensed/static/RobotoCondensed-Light.ttf);
+}
+@font-face{
+    font-family: "CondensedMed";
+    src: url(shrift/Roboto_Condensed/static/RobotoCondensed-Regular.ttf);
+}
+.header{
+    width: 100vw;
+    height: 20vh;
+    background-color: #202020;
+}
+nav{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    justify-content: space-around;
+}
+.obs{
+    width: 25vw;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.asdasd ul{
+    font-family: "Condensed", sans-serif;
+    width: 20vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.asdasd ul a:hover{
+    text-decoration: underline;
+}
+.asdasd a{
+    color: white;
+    font-size: 20px;
+    list-style: none;
+    text-decoration: none;
+}
+.langueage{
+    font-family: "Condensed", sans-serif;
+    font-size: 20px;
+    color: white;
+}
+footer{
+    width: 100vw;
+    height: 110vh;
+    background-color: #202020;
+}
+.Namee{
+    width: 100vw;
+    height: 10vh;
+    font-size: 35px;
+    font-family: "Condensed", sans-serif;
+    font-weight: lighter;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.centro{
+    width: 100vw;
+    height: 70vh;
+    display: flex;
+    color: white;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.centro2{
+    width: 40vw;
+    height: 50vh;
+    font-family: "Condensed", sans-serif;
+    display: flex;
+    font-size: 25px;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.f2{
+    width: 20vw;
+    height: 30vh;
+    font-family: "Condensed", sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.f3{width: 58px; height: 58px;}
+.f4{width: 50px; height: 50px;}
+.Prisoed{
+    width: 100vw;
+    height: 25vh;
+    color: white;
+    font-family: "Condensed", sans-serif;
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+.fof1{width: 25vw; height: 10vh; display: flex; justify-content: space-evenly;}
+.f7{width: 40px; height: 40px;}
